@@ -3,7 +3,7 @@
    Backend: http://localhost:5000
    ============================================ */
 
-const API = 'http://localhost:5000';
+const API = "https://travel-backend-eh3l.onrender.com";
 
 /* ─────────────────────────────────────────────
    CITIES DATALIST — fetch from backend
